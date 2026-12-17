@@ -15,7 +15,7 @@ toggleBtn.addEventListener("click", () => {
 });
 const translations = {
     ar: {
-        brand: "عبد الحكيم",
+        brand: "عبد الحكيم.....",
         nav_about: "عني",
         nav_skills: "مهاراتي",
         nav_projects: "مشاريعي",
