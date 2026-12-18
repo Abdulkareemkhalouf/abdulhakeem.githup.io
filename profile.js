@@ -15,7 +15,7 @@ toggleBtn.addEventListener("click", () => {
 });
 const translations = {
     ar: {
-        brand: "عبد الحكيم.....",
+        brand: "عبدالحيكم خلوف",
         nav_about: "عني",
         nav_skills: "مهاراتي",
         nav_projects: "مشاريعي",
@@ -38,7 +38,7 @@ const translations = {
         contact_title:"تواصل معي"
     },
     en: {
-        brand: "Abdulhakeem",
+        brand: "Abdulhakeem Khalof",
         nav_about: "About",
         nav_skills: "Skills",
         nav_projects: "Projects",
